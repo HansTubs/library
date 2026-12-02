@@ -14,3 +14,7 @@ class LibraryBook(models.Model):
         string="Author",
         required=True,
     )
+    category_id = fields.Many2many(
+        comodel_name="library.book.category",
+        string="Categories",
+    )
