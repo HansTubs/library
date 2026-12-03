@@ -14,3 +14,9 @@ class LibraryBookCategory(models.Model):
             "Must be a Unique Book Category",
         )
     ]
+
+    @api.onchange("name")
+    def _onchange_name(self):
+        for record in self:
+            if record.name:
+                record.name = record.name.capitalize()
