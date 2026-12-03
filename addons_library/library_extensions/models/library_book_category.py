@@ -6,7 +6,7 @@ class LibraryBookCategory(models.Model):
     _name = "library.book.category"
 
     name = fields.Char(string="Name",
-                           required=True,)
+                           required=True,).capitalize()
     
     _sql_constraints = [
         (
