@@ -10,8 +10,8 @@ class LibraryBookCategory(models.Model):
     
     _sql_constraints = [
         (
-            "name_unique",
+            "unique_name",
             "UNIQUE(name)",
-            "The book category name must be unique.",
+            "Must be a Unique Book Category",
         )
     ]
